@@ -9,7 +9,7 @@ No package installation or build step is needed. Opening `index.html` directly a
 
 ## Publish with GitHub Pages
 
-Push the files, then in the repository's **Settings → Pages**, choose **Deploy from a branch**, your branch, and **/ (root)**. All asset URLs are relative and support the repository subpath. `.nojekyll` disables Jekyll processing. 
+Push the files, then in the repository's **Settings → Pages**, choose **Deploy from a branch**, your branch, and **/ (root)**. All asset URLs are relative and support the repository subpath. `.nojekyll` disables Jekyll processing.
 
 ## Content and assets
 
