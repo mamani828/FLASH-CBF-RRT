@@ -13,13 +13,13 @@ Push the files, then in the repository's **Settings → Pages**, choose **Deploy
 
 ## Content and assets
 
-- `index.html`: author information, paper summary, results, and BibTeX coming-soon notice.
+- `index.html`: author information, paper summary, results, arXiv link, and BibTeX.
 - `style.css`: responsive academic layout.
 - `script.js`: accessible method tabs and reduced-motion handling.
 - `assets/documents/`: supplied paper and presentation, retained locally and excluded from Git.
 - `assets/videos/`: original embedded slide videos and H.264 conversions of slide GIFs.
 - `assets/images/`: slide-derived video posters.
 
-The paper `icra_cbf_sdf-1.pdf` is the source of all quantitative results (Tables I and II). Videos and horizon illustrations are extracted from `FLASH-CBF-RRT_Presentation.pptx`. arXiv and code are labeled coming soon; the available implementation repository is private. BibTeX is marked coming soon. Update the citation and code link when those are public.
+The paper `icra_cbf_sdf-1.pdf` is the source of all quantitative results (Tables I and II). Videos and horizon illustrations are extracted from `FLASH-CBF-RRT_Presentation.pptx`. The paper is on arXiv ([2610.24149](https://arxiv.org/abs/2610.24149)) and the BibTeX entry is in the citation section. Code is labeled coming soon; the implementation repository is private. Update the code link when it is public.
 
 The page uses an optional Google Fonts stylesheet, with local system font fallbacks. No analytics, frameworks, or third-party scripts.

@@ -29,3 +29,11 @@ function applyMotionPreference() {
 }
 applyMotionPreference();
 reducedMotion.addEventListener('change', applyMotionPreference);
+document.querySelectorAll('[data-copy]').forEach(button => {
+  button.addEventListener('click', () => {
+    navigator.clipboard.writeText(document.getElementById(button.dataset.copy).textContent).then(() => {
+      button.textContent = 'Copied';
+      setTimeout(() => { button.textContent = 'Copy'; }, 1500);
+    }).catch(() => {});
+  });
+});

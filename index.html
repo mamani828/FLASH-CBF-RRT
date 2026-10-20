@@ -19,10 +19,10 @@
 <p class="affiliations"><sup>1</sup> San Diego State University &nbsp; <sup>2</sup> University of California San Diego</p>
 <p class="equal">* Equal contribution</p>
 <div class="resources">
-<span class="pill unavailable" aria-disabled="true"><span aria-hidden="true">▤</span> arXiv (coming soon)</span>
+<a class="pill" href="https://arxiv.org/abs/2610.24149"><span aria-hidden="true">▤</span> arXiv</a>
 <span class="pill unavailable" aria-disabled="true"><span aria-hidden="true">⌘</span> Code (coming soon)</span>
 <a class="pill" href="#real-world"><span aria-hidden="true">▶</span> Videos</a>
-<a class="pill" href="#citation"><span aria-hidden="true">❞</span> BibTeX (coming soon)</a>
+<a class="pill" href="#citation"><span aria-hidden="true">❞</span> BibTeX</a>
 </div>
 </header>
 <main>
@@ -49,6 +49,15 @@
 <div class="table-wrap"><table><caption>Planner comparison · medians from Table I</caption><thead><tr><th scope="col">Method</th><th scope="col">Solved ↑</th><th scope="col">Time (ms) ↓</th><th scope="col">Evaluations ↓</th><th scope="col">Tree nodes ↓</th><th scope="col">Path (rad) ↓</th></tr></thead><tbody><tr class="ours"><th scope="row">FLASH-CBF-RRT</th><td>689</td><td><strong>4.45</strong></td><td><strong>298</strong></td><td>11</td><td>10.01</td></tr><tr><th scope="row">RRT-Connect</th><td>689</td><td>17.00</td><td>3,597</td><td>20</td><td>13.69</td></tr><tr><th scope="row">CBF-RRT-Connect</th><td>689</td><td>17.24</td><td>1,119</td><td>11</td><td>9.86</td></tr><tr><th scope="row">No-QP</th><td>601</td><td>92.69</td><td>10,639</td><td>90</td><td>17.66</td></tr><tr><th scope="row">L1 (first-order bound)</th><td>689</td><td>7.45</td><td>529</td><td>11</td><td>9.87</td></tr><tr><th scope="row">No-QP + L2</th><td>631</td><td>12.24</td><td>682</td><td>99</td><td>17.93</td></tr></tbody></table></div><p class="caption">Evaluations denote collision checks for RRT-Connect, integration steps for No-QP, or CBF-QP iterations; their computational costs differ. All CBF-based returned paths passed collision auditing; one RRT-Connect path did not.</p>
 <details class="ablation"><summary><h3>What does the adaptive horizon contribute?</h3></summary><p>With the same constraint screening, the second-order horizon is 3.75× faster than fixed-step propagation and uses 3.76× fewer QP solves.</p><div class="table-wrap"><table><caption>Adaptive-horizon ablation · medians</caption><thead><tr><th scope="col">Horizon</th><th scope="col">Solved</th><th scope="col">Time (ms)</th><th scope="col">Filter evaluations</th></tr></thead><tbody><tr><th scope="row">Fixed step</th><td>689</td><td>16.69</td><td>1,119</td></tr><tr><th scope="row">First order (L1)</th><td>689</td><td>7.45</td><td>529</td></tr><tr class="ours"><th scope="row">Second order (ours)</th><td>689</td><td>4.45</td><td>298</td></tr></tbody></table></div></details></section>
 <section class="section container" id="real-world"><h2>Real-World Experiments</h2><p class="prose intro">Planning in the full <strong>17-DoF configuration space of Reachy2</strong>. An onboard RGB-D camera supplies observations for a Kernel-SDF map, and the OMPL planner coordinates the mobile base and both arms around tabletop obstacles.</p><figure><video controls muted loop playsinline preload="metadata" poster="assets/images/reachy2-poster.png" aria-label="Reachy2 experiment showing the robot, RGB-D camera, and RViz map"><source src="assets/videos/reachy2.mp4" type="video/mp4"></video><figcaption>Real-world motion alongside the RGB-D camera view and the RViz representation, from the supplementary presentation.</figcaption></figure><div class="table-wrap"><table><caption>100 randomized onboard planning queries · medians from Table II</caption><thead><tr><th scope="col">Method</th><th scope="col">Solved</th><th scope="col">Time (ms) ↓</th><th scope="col">Evaluations ↓</th><th scope="col">Arm motion (rad) ↓</th></tr></thead><tbody><tr class="ours"><th scope="row">FLASH-CBF-RRT</th><td>100 / 100</td><td>12.21</td><td>206.5</td><td>1.675</td></tr><tr><th scope="row">RRT-Connect</th><td>100 / 100</td><td>27.05</td><td>856.5</td><td>1.973</td></tr></tbody></table></div></section>
-<section class="section container prose" id="citation"><h2>BibTeX</h2><p class="caption">Coming soon.</p></section>
+<section class="section container prose" id="citation"><div class="citation-heading"><h2>BibTeX</h2><button class="copy" type="button" data-copy="bibtex">Copy</button></div><pre id="bibtex"><code>@article{amani2026flashcbfrrt,
+  title         = {{FLASH-CBF-RRT}: Fast Lipschitz-Adaptive Safe Horizon {CBF} Steering for Certified Motion Planning},
+  author        = {Amani, Mani and Mojtahedi, Hesam and Akhavian, Reza and Atanasov, Nikolay and Lee, Ki Myung Brian},
+  journal       = {arXiv preprint arXiv:2610.24149},
+  year          = {2026},
+  eprint        = {2610.24149},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2610.24149}
+}</code></pre></section>
 </main>
 </body></html>
